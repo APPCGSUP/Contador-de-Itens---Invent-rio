@@ -1,0 +1,7 @@
+{
+  "name": "Contador de Inventário IA",
+  "description": "Aplicativo inteligente para contar itens pequenos automaticamente usando a câmera e inteligência artificial Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
